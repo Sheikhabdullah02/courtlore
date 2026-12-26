@@ -1,0 +1,104 @@
+/* Results Page Styles */
+.results-page {
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 40px;
+    color: #1a1a2e;
+}
+
+.results-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.result-card {
+    background: white;
+    border: 2px solid #eeeeee;
+    border-radius: 10px;
+    padding: 25px;
+    transition: all 0.3s;
+}
+
+.result-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.result-date {
+    color: #f5a623;
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.result-teams {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.result-team {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.result-team-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.result-score {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.winner .result-team-name {
+    color: #1a1a2e;
+}
+
+.winner .result-score {
+    color: #2e7d32;
+}
+
+.loser .result-team-name {
+    color: #999;
+}
+
+.loser .result-score {
+    color: #999;
+}
+
+.winner-badge {
+    background: #2e7d32;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.result-divider {
+    text-align: center;
+    padding: 0 20px;
+    color: #666;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.result-venue {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+}

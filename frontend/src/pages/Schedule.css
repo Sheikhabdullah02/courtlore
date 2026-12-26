@@ -1,0 +1,116 @@
+/* Schedule Page Styles */
+.schedule-page {
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 40px;
+    color: #1a1a2e;
+}
+
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.schedule-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 2px solid #eeeeee;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+    transition: all 0.3s;
+}
+
+.schedule-card:hover {
+    border-color: #f5a623;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Date Section */
+.schedule-date {
+    background: #1a1a2e;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 70px;
+}
+
+.date-day {
+    font-size: 12px;
+    color: #f5a623;
+    text-transform: uppercase;
+}
+
+.date-number {
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.date-month {
+    font-size: 12px;
+    color: #cccccc;
+}
+
+/* Match Info */
+.schedule-match {
+    flex: 1;
+}
+
+.schedule-teams {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.home-team, .away-team {
+    color: #1a1a2e;
+}
+
+.vs-badge {
+    background: #f5a623;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.schedule-details {
+    display: flex;
+    gap: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Status */
+.status-upcoming {
+    background: #e3f2fd;
+    color: #1565c0;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.no-matches {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+    font-size: 18px;
+}
