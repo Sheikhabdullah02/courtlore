@@ -1,4 +1,4 @@
-# Courtlore
+# Courtlore: a basketball league website in React and MySQL
 
 A basketball league site. It shows teams and rosters, player averages, upcoming fixtures and past results, all read from a MySQL database.
 
